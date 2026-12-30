@@ -1,0 +1,141 @@
+{
+  "model": "gemini-helium",
+  "album_note": "Side A travels from a small work-call sketch into bigger public tools, late-night experiments, and a brief afternoon detour. Flipping to Side B strips the sound down to quiet studies and early drafts before warming into daytime music tools and a gentle music box close.",
+  "tracks": {
+    "cue": {
+      "quote": "something for my own work calls",
+      "lead": "epiano",
+      "beat": "heartbeat",
+      "chords": "still",
+      "space": "room",
+      "tempo": -4,
+      "reason": "Work-call notes rarely start late at night, so a soft electric piano and hushed double kick keep this small room calm and focused."
+    },
+    "cue-saas": {
+      "quote": "help a lot of other people out there",
+      "lead": "guitar",
+      "beat": "four",
+      "chords": "hopeful",
+      "space": "hall",
+      "tempo": 4,
+      "reason": "Opening the sketch out into a wide hall, guitar and a steady dance pulse carry the long push behind an unfinished public product."
+    },
+    "striktek": {
+      "quote": "take human emotion out of trading",
+      "lead": "marimba",
+      "beat": "shaker",
+      "chords": "restless",
+      "space": "dry",
+      "tempo": 6,
+      "reason": "A dry marimba beside a brisk shaker suits strict process over feeling, while restless minor chords echo those late-night runs."
+    },
+    "blacktop": {
+      "quote": "one of my favourite games",
+      "lead": "organ",
+      "beat": "halftime",
+      "chords": "wistful",
+      "space": "room",
+      "tempo": -6,
+      "reason": "Built from afternoon into midnight, this first arcade attempt rides heavy organ and a slow, weighty beat in a small room."
+    },
+    "earcue": {
+      "quote": "around two in the morning, when everyone was asleep",
+      "lead": "music_box",
+      "beat": "none",
+      "chords": "still",
+      "space": "hall",
+      "tempo": -10,
+      "reason": "Without any drums, a lone music box hangs in a wide hall, staying quiet enough for late earbuds while everyone sleeps."
+    },
+    "freqeffects": {
+      "quote": "I make the cables myself",
+      "lead": "guitar",
+      "beat": "boombap",
+      "chords": "steady",
+      "space": "dry",
+      "tempo": 2,
+      "reason": "Nothing polished or distant here: close guitar and a crisp hip-hop beat match a handmade cable store built overnight into the afternoon."
+    },
+    "reucstack": {
+      "quote": "Another idea I'm working on.",
+      "lead": "flute",
+      "beat": "shaker",
+      "chords": "hopeful",
+      "space": "room",
+      "tempo": 4,
+      "reason": "Daylight changes the air on this brief afternoon detour, pairing bright flute with a light shaker for a quick side idea."
+    },
+    "deep-learning": {
+      "quote": "starting from the basics",
+      "lead": "epiano",
+      "beat": "none",
+      "chords": "still",
+      "space": "dry",
+      "tempo": -12,
+      "reason": "Side B strips right back to the basics, with bare electric piano sitting close and drumless after midnight."
+    },
+    "langgraph": {
+      "quote": "I was learning LangGraph and LangChain.",
+      "lead": "marimba",
+      "beat": "heartbeat",
+      "chords": "steady",
+      "space": "room",
+      "tempo": 6,
+      "reason": "Step-by-step exercises call for clear patterns, so marimba phrases sit neatly over a soft double kick inside a modest room."
+    },
+    "tradebot": {
+      "quote": "before the AI boom reached my own work",
+      "lead": "organ",
+      "beat": "halftime",
+      "chords": "restless",
+      "space": "hall",
+      "tempo": -4,
+      "reason": "Long before its later twin, this overnight trading build gets echoing organ and a slow, restless weight in a wide hall."
+    },
+    "rapassist": {
+      "quote": "wanted to learn freestyle rapping",
+      "lead": "epiano",
+      "beat": "boombap",
+      "chords": "wistful",
+      "space": "dry",
+      "tempo": 0,
+      "reason": "Put together quickly late at night, dry electric piano chops leave room over a hip-hop beat for freestyle practice."
+    },
+    "aurora": {
+      "quote": "This one got finished.",
+      "lead": "flute",
+      "beat": "none",
+      "chords": "hopeful",
+      "space": "hall",
+      "tempo": -6,
+      "reason": "Drifting flute with no drums across a wide hall mirrors late-night visual polish on a study piece that actually got finished."
+    },
+    "callblock": {
+      "quote": "annoyed with spam calls",
+      "lead": "marimba",
+      "beat": "four",
+      "chords": "restless",
+      "space": "dry",
+      "tempo": 8,
+      "reason": "Annoyance drives the pace here, pushing sharp, dry marimba onto a brisk dance pulse during a quick late-evening fix."
+    },
+    "visualizer": {
+      "quote": "I really like this one.",
+      "lead": "guitar",
+      "beat": "boombap",
+      "chords": "hopeful",
+      "space": "room",
+      "tempo": 0,
+      "reason": "Mid-afternoon warmth suits a favourite Sunday build, with easy guitar riding a laid-back hip-hop beat in a small room."
+    },
+    "generator": {
+      "quote": "already far better ones out there",
+      "lead": "music_box",
+      "beat": "heartbeat",
+      "chords": "wistful",
+      "space": "hall",
+      "tempo": -8,
+      "reason": "To close the sleeve, a fragile music box fades gently over a quiet pulse, fitting an early-evening plugin set aside for better tools."
+    }
+  }
+}
