@@ -73,3 +73,12 @@ dl { display: grid; grid-template-columns: 14rem minmax(0, 60ch); gap: 1rem 2.5r
   .player { grid-template: "title" auto "intro" auto "deck" auto "now" auto "controls" auto "mix" auto "tracks" auto / minmax(0, 1fr); }
   .mix { grid-area: mix; margin: 0; }
 }
+@media (min-width: 821px) {
+  h1 { font-size: clamp(2.25rem, 4.5vw, 5.25rem); white-space: nowrap; }
+}
+@media (min-width: 821px) and (max-height: 800px) {
+  .player { padding-top: 1.25rem; padding-bottom: .5rem; row-gap: .5rem; }
+  .controls { margin: .9rem 0; }
+  #tracks button { padding-block: .1rem; }
+  #lyric { min-height: 1.25em; -webkit-line-clamp: 1; }
+}
