@@ -79,7 +79,7 @@ function showMoment() {
   const e = t.events[i];
   const size = side === 'A' ? `${plural(e.add, 'line')} added, ${e.del.toLocaleString('en')} removed` : plural(e.files, 'file');
   $('when').textContent = `${date(e.t, { weekday: 'long', day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit', hour12: true })}. ${size}${e.by === 'claude' ? ', by Claude' : ''}.`;
-  $('lyric').textContent = e.text ?? 'This commit isn't public, so its message stays off the record.';
+  $('lyric').textContent = e.text ?? "This commit isn't public, so its message stays off the record.";
 }
 
 async function go(track, at, play) {
