@@ -133,7 +133,7 @@ try {
   setSide('A');
   for (const id of ['play', 'flip', 'seek']) $(id).disabled = false;
   new ResizeObserver(() => record.resize()).observe($('record'));
-  document.fonts.load('40px Shrikhand').then(() => record.resize());
+  Promise.all([document.fonts.load('40px Shrikhand'), document.fonts.load('500 16px Mukta')]).then(() => record.resize());
   requestAnimationFrame(frame);
 } catch (err) {
   console.error(err);
