@@ -1,0 +1,11 @@
+{
+  "name": "2026-on-record",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "extract": "node scripts/extract.mjs",
+    "produce": "node --env-file-if-exists=.env scripts/produce.mjs",
+    "test": "node --test test/*.test.mjs",
+    "dev": "python -m http.server 4826 --bind 127.0.0.1 --directory public"
+  }
+}

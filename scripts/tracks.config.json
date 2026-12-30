@@ -1,0 +1,185 @@
+{
+  "year": 2026,
+  "utcOffsetMinutes": 330,
+  "tracks": [
+    {
+      "id": "cue",
+      "side": "A",
+      "title": "Cue",
+      "folder": "interview-help",
+      "authors": [
+        "omkarkamale001-dev",
+        "checkomkar",
+        "Omkar Kamale"
+      ],
+      "messages": true,
+      "about": "A desktop overlay that transcribes calls live and streams short answers.",
+      "story": "I wanted something for my own work calls: a tool that takes the meeting notes and helps me prepare answers for stakeholders."
+    },
+    {
+      "id": "cue-saas",
+      "side": "A",
+      "title": "Cue SaaS",
+      "folder": "cue-saas",
+      "authors": [
+        "omkarkamale001-dev",
+        "checkomkar",
+        "Omkar Kamale"
+      ],
+      "messages": false,
+      "about": "Cue rebuilt as a product, with a cloud API, a web dashboard and a Windows client.",
+      "story": "I thought Cue could help a lot of other people out there. It's still in beta, with a lot of signups and a couple of paid users.",
+      "link": {
+        "text": "cueapp.si",
+        "url": "https://www.cueapp.si/"
+      },
+      "proud": true
+    },
+    {
+      "id": "striktek",
+      "side": "A",
+      "title": "Striktek",
+      "folder": "ai-assisted-trading",
+      "authors": [
+        "omkarkamale001-dev",
+        "checkomkar",
+        "Omkar Kamale",
+        "Claude"
+      ],
+      "messages": true,
+      "about": "Research and paper trading for NIFTY and BANKNIFTY options. Claude's commits play as a second instrument.",
+      "story": "I always wanted a trading assistant, because I want to take human emotion out of trading and follow the process strictly. What better way to backtest your strategies than with AI and stock data?"
+    },
+    {
+      "id": "blacktop",
+      "side": "A",
+      "title": "Blacktop Brawl",
+      "folder": "roadrash",
+      "authors": [
+        "omkarkamale001-dev"
+      ],
+      "messages": true,
+      "about": "A motorbike racing and brawling game, from prototype to loading screen in about eight hours.",
+      "story": "Road Rash was one of my favourite games, and I wanted to make it in 3D. This is the first try. I'll keep refining it."
+    },
+    {
+      "id": "aurora",
+      "side": "A",
+      "title": "Aurora",
+      "folder": "threejs/threejsbegin",
+      "authors": [
+        "omkarkamale001-dev"
+      ],
+      "messages": true,
+      "about": "A Three.js website with a statue and a particle nebula.",
+      "story": "I was learning how to use Three.js in website development. This one got finished.",
+      "link": {
+        "text": "aurorathreejs.vercel.app",
+        "url": "https://aurorathreejs.vercel.app/"
+      },
+      "proud": true
+    },
+    {
+      "id": "earcue",
+      "side": "A",
+      "title": "EarCue",
+      "folder": "ear-cue",
+      "authors": [
+        "omkarkamale001-dev"
+      ],
+      "messages": false,
+      "about": "An Android prototype of an assistant that has no screen and speaks through earbuds.",
+      "story": "It first worked in my ears around two in the morning, when everyone was asleep. We always need a screen to use AI. What if we didn't?"
+    },
+    {
+      "id": "freqeffects",
+      "side": "A",
+      "title": "FreqEffects",
+      "folder": "freqeffects",
+      "authors": [
+        "checkomkar"
+      ],
+      "messages": true,
+      "about": "An online store for handmade audio cables.",
+      "story": "I make the cables myself, for studios, guitarists, home studio owners, hobbyists and music professionals.",
+      "link": {
+        "text": "freqeffects.com",
+        "url": "https://freqeffects.com/"
+      },
+      "proud": true
+    },
+    {
+      "id": "reucstack",
+      "side": "A",
+      "title": "ReucStack",
+      "folder": "reucstack",
+      "authors": [
+        "omkarkamale001-dev"
+      ],
+      "messages": true,
+      "about": "A site for an interview outsourcing service.",
+      "story": "Another idea I'm working on. Companies need interviewers because their employees are busy, and freelance interviewers get a chance to earn a side income.",
+      "link": {
+        "text": "reucstack.com",
+        "url": "https://reucstack.com/"
+      }
+    },
+    {
+      "id": "deep-learning",
+      "side": "B",
+      "title": "Deep Learning",
+      "folder": "DLLearning",
+      "about": "Neural network basics in PyTorch, ending at image classification.",
+      "story": "Still a work in progress. I need to learn a lot, starting from the basics."
+    },
+    {
+      "id": "langgraph",
+      "side": "B",
+      "title": "Three Small Agents",
+      "folder": "LearnLangGraph",
+      "about": "LangGraph exercises: a chatbot, one with memory, and one that reasons and acts.",
+      "story": "I was learning LangGraph and LangChain."
+    },
+    {
+      "id": "tradebot",
+      "side": "B",
+      "title": "TradeBot",
+      "folder": "TradingAssistant",
+      "about": "A first go at a trading platform, six months before Striktek.",
+      "story": "This came before the AI boom reached my own work. With Striktek I'm moving it forward."
+    },
+    {
+      "id": "rapassist",
+      "side": "B",
+      "title": "RapAssist",
+      "folder": "RapAssist",
+      "about": "A practice app for freestyle rappers.",
+      "story": "Inspired by Harry Mack. I wanted to learn freestyle rapping."
+    },
+    {
+      "id": "callblock",
+      "side": "B",
+      "title": "CallBlock",
+      "folder": "Callblock2",
+      "about": "An Android app that screens spam calls.",
+      "story": "I was annoyed with spam calls, and with Truecaller asking me to pay. So I built my own."
+    },
+    {
+      "id": "visualizer",
+      "side": "B",
+      "title": "Music Visualizer",
+      "folder": "music-visualizer",
+      "about": "Turns an audio file into a video, in the browser.",
+      "story": "I make music, so I built my own visualizer for posting it on Instagram. I really like this one."
+    },
+    {
+      "id": "generator",
+      "side": "B",
+      "title": "Music Generator",
+      "folder": "music-generator",
+      "about": "A VST plugin that writes melodies, chords and drum patterns as MIDI.",
+      "story": "I was trying to build a VST plugin. Later I realised there are already far better ones out there."
+    }
+  ],
+  "closing": "What changed in September? I got a Claude Pro subscription."
+}

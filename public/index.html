@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026, on record</title>
+<meta name="description" content="A year of Omkar's side projects as a playable record. Every note is a real commit or file edit.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%2325101f'/><circle cx='16' cy='16' r='6' fill='%23b9e0e6'/><circle cx='16' cy='16' r='1.5' fill='%23f0ac1b'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700&family=Shrikhand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="player" aria-label="Record player">
+    <div class="deck"><canvas id="record" role="img" aria-label="A vinyl record whose grooves are drawn from project activity. Use the track list and position slider to move around it."></canvas></div>
+    <div class="sleeve">
+      <h1>2026, on record</h1>
+      <p class="intro">Omkar's year of side projects, pressed to vinyl. Every phrase you hear is a real commit or file edit.</p>
+      <div class="controls">
+        <button id="play" class="primary" disabled>Play</button>
+        <button id="flip" disabled>Flip to side B</button>
+      </div>
+      <label class="mix" id="mix" hidden><input type="checkbox" id="gemini" checked> Play Gemini's arrangement</label>
+      <ol id="tracks"></ol>
+    </div>
+    <div class="now">
+      <p id="when"></p>
+      <p id="lyric">Loading the record.</p>
+      <label class="seek"><span>Position in track</span><input id="seek" type="range" min="0" max="1000" value="0" disabled></label>
+    </div>
+  </section>
+  <section class="notes">
+    <div class="year">
+      <h2>Liner notes</h2>
+      <p id="year"></p>
+      <p id="album-note" hidden></p>
+    </div>
+    <div class="sides" id="sides"></div>
+    <article class="how">
+      <h2>How the year became music</h2>
+      <dl>
+        <dt>Each commit is a phrase</dt><dd>Bigger changes play more notes. Mostly added lines rise, mostly deleted lines fall.</dd>
+        <dt>The clock sets the pitch</dt><dd>Work at 2 in the afternoon sounds high and work at 2 in the morning sounds low. Projects built mostly at night are in a minor key.</dd>
+        <dt>Time off is silence</dt><dd>When a project sat for most of a day or longer, the drums drop out. Long gaps are shortened.</dd>
+        <dt>Side B is worn</dt><dd>Omkar never committed those projects, so all that's left is when each file was last saved. The sound is duller to match.</dd>
+        <dt id="gem-dt" hidden>Gemini is the producer</dt><dd id="gem-dd" hidden>It read each project's numbers and Omkar's own words, then chose the instrument, beat, chords, echo and tempo. It can't change which notes play or when they fall in the bar.</dd>
+      </dl>
+    </article>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
